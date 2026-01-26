@@ -1,9 +1,14 @@
 package tobyspring.hellospringdev;
 
+import org.springframework.stereotype.Component;
+
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
+// 나는 bean component 야 라는걸 밝히는 어노테이션
+// 프로그램이 실행되는 시점에서 어노테이션 정보를 읽어옴 , 메타프로그래밍이라고 함
+@Component
 public class PaymentService {
     private final ExRateProvider exRateProvider;
 
