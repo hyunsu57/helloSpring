@@ -1,4 +1,4 @@
-package tobyspring.hellospringdev;
+package tobyspring.hellospringdev.exrate;
 
 import java.io.IOException;
 import java.math.BigDecimal;

@@ -1,4 +1,4 @@
-package tobyspring.hellospringdev;
+package tobyspring.hellospringdev.payment;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

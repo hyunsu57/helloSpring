@@ -1,6 +1,7 @@
-package tobyspring.hellospringdev;
+package tobyspring.hellospringdev.payment;
 
 import org.springframework.stereotype.Component;
+import tobyspring.hellospringdev.exrate.ExRateProvider;
 
 import java.io.IOException;
 import java.math.BigDecimal;
