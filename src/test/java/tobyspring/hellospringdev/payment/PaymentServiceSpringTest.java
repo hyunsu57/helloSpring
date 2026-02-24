@@ -27,7 +27,6 @@ class PaymentServiceSpringTest {
     @DisplayName("prepare 메소드가 요구사항 3가지를 잘 충족했는지 검증")
     void prepare() throws IOException {
         //PaymentService paymentService = beanFactory.getBean(PaymentService.class);
-asdasd
         Payment payment = paymentService.prepare(1L, "USD", BigDecimal.TEN);
         Assertions.assertThat(payment.getExRate()).isEqualByComparingTo(BigDecimal.valueOf(1_000));
 

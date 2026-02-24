@@ -1,10 +1,12 @@
 package tobyspring.hellospringdev.payment;
 
+import org.springframework.stereotype.Component;
 import tobyspring.hellospringdev.exrate.ExRateProvider;
 
 import java.io.IOException;
 import java.math.BigDecimal;
 
+@Component
 public class ExRateProviderStub implements ExRateProvider {
     private BigDecimal exRate;
     public ExRateProviderStub(BigDecimal exRate) {
