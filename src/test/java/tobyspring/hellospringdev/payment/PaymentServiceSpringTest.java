@@ -7,14 +7,14 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.test.context.ContextConfiguration;
 import org.springframework.test.context.junit.jupiter.SpringExtension;
-import tobyspring.hellospringdev.TestObjectFactory;
+import tobyspring.hellospringdev.TestPaymentConfig;
 
 import java.io.IOException;
 import java.math.BigDecimal;
 
 
 @ExtendWith(SpringExtension.class)// jnuit에서 아래 기능을 사용하려면 이것을 먼저 선언해야한다
-@ContextConfiguration(classes = TestObjectFactory.class)    // 구성정보를 미리 읽을 수있게 설정하여 스프링컨테이너를 만든다
+@ContextConfiguration(classes = TestPaymentConfig.class)    // 구성정보를 미리 읽을 수있게 설정하여 스프링컨테이너를 만든다
 class PaymentServiceSpringTest {
 
     //@Autowired BeanFactory beanFactory;
@@ -27,7 +27,7 @@ class PaymentServiceSpringTest {
     @DisplayName("prepare 메소드가 요구사항 3가지를 잘 충족했는지 검증")
     void prepare() throws IOException {
         //PaymentService paymentService = beanFactory.getBean(PaymentService.class);
-
+asdasd
         Payment payment = paymentService.prepare(1L, "USD", BigDecimal.TEN);
         Assertions.assertThat(payment.getExRate()).isEqualByComparingTo(BigDecimal.valueOf(1_000));
 
